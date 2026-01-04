@@ -1,0 +1,380 @@
+[Script Info]
+ScriptType: v4.00+
+SubtitleLanguage: English
+Timer: 0.0000
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+LayoutResX: 640
+LayoutResY: 360
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: TopLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,7,0010,0010,0018,0
+Style: TopCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: TopRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,9,0010,0010,0018,0
+Style: CenterLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,4,0010,0010,0018,0
+Style: CenterCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,5,0010,0010,0018,0
+Style: CenterRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,6,0010,0010,0018,0
+Style: BottomLeft,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,1,0010,0010,0018,0
+Style: BottomCenter,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: BottomRight,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,3,0010,0010,0018,0
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:03.05,0:00:06.93,BottomCenter,,0000,0000,0000,,{\i1}Terenezza's disappearance{\i0}\N{\i1}and the Palmian scheming...{\i0}
+Dialogue: 0,0:00:11.68,0:00:14.59,BottomCenter,,0000,0000,0000,,{\i1}I fear this bodes ill.{\i0}
+Dialogue: 0,0:00:16.68,0:00:22.26,BottomCenter,,0000,0000,0000,,{\i1}"I look forward to seeing you{\i0}\N{\i1}in a month at Diana Cathedral."{\i0}
+Dialogue: 0,0:00:22.34,0:00:23.47,BottomCenter,,0000,0000,0000,,{\i1}"Diana."{\i0}
+Dialogue: 0,0:00:27.01,0:00:31.05,BottomCenter,,0000,0000,0000,,No matter what else happens,\NI will protect you...
+Dialogue: 0,0:00:31.59,0:00:32.84,BottomCenter,,0000,0000,0000,,Saint Diana.
+Dialogue: 0,0:02:03.97,0:02:08.97,TopCenter,,0000,0000,0000,,MAY I SEND THIS PIG FLYING INTO THE SKY?
+Dialogue: 0,0:02:09.93,0:02:11.51,BottomCenter,,0000,0000,0000,,I will repeat myself, Dear Brother.
+Dialogue: 0,0:02:11.59,0:02:14.55,BottomCenter,,0000,0000,0000,,I wish to go on a hot springs tour.
+Dialogue: 0,0:02:14.93,0:02:18.97,BottomCenter,,0000,0000,0000,,I suspect this is just a pretense\Nto punch someone, Dear Sister.
+Dialogue: 0,0:02:19.05,0:02:20.26,BottomCenter,,0000,0000,0000,,How cruel.
+Dialogue: 0,0:02:20.34,0:02:23.14,BottomCenter,,0000,0000,0000,,Do you lack trust in your sister\Nto such a degree?
+Dialogue: 0,0:02:23.22,0:02:24.76,BottomCenter,,0000,0000,0000,,Trust?
+Dialogue: 0,0:02:24.84,0:02:26.22,BottomCenter,,0000,0000,0000,,The audacity of you.
+Dialogue: 0,0:02:26.30,0:02:31.43,BottomCenter,,0000,0000,0000,,I have not forgotten how you lied\Nabout your "vow" with Prince Julius.
+Dialogue: 0,0:02:31.76,0:02:36.30,BottomCenter,,0000,0000,0000,,For one, fleeting moment, I thought\Nthat you had found marital bliss...
+Dialogue: 0,0:02:36.39,0:02:38.39,BottomCenter,,0000,0000,0000,,But we did make a vow.
+Dialogue: 0,0:02:38.47,0:02:40.80,BottomCenter,,0000,0000,0000,,That is entirely beside the point!
+Dialogue: 0,0:02:41.51,0:02:44.80,BottomCenter,,0000,0000,0000,,You're not going to try and\Npunch the "saint," are you?
+Dialogue: 0,0:02:46.22,0:02:49.93,BottomCenter,,0000,0000,0000,,That's right! You try to go on a trip\Nthis same time every year!
+Dialogue: 0,0:02:50.01,0:02:51.97,BottomCenter,,0000,0000,0000,,And the hot springs itinerary you showed me
+Dialogue: 0,0:02:52.05,0:02:54.51,BottomCenter,,0000,0000,0000,,is almost the same route\Nas the holy land pilgrimage...
+Dialogue: 0,0:02:54.59,0:02:55.55,BottomCenter,,0000,0000,0000,,Dear Brother.
+Dialogue: 0,0:02:55.64,0:03:00.30,BottomCenter,,0000,0000,0000,,The saint is beloved by the people\Nand indispensable to the kingdom.
+Dialogue: 0,0:03:00.39,0:03:04.93,BottomCenter,,0000,0000,0000,,I would never dream of socking\Nsuch an honored personage.
+Dialogue: 0,0:03:07.26,0:03:08.30,BottomCenter,,0000,0000,0000,,Very well.
+Dialogue: 0,0:03:08.59,0:03:10.30,BottomCenter,,0000,0000,0000,,I'll approve your hot springs tour.
+Dialogue: 0,0:03:10.39,0:03:11.84,BottomCenter,,0000,0000,0000,,But try not to cause any more tro—
+Dialogue: 0,0:03:11.93,0:03:13.09,BottomCenter,,0000,0000,0000,,You have my thanks.
+Dialogue: 0,0:03:13.18,0:03:15.72,BottomCenter,,0000,0000,0000,,I shall take my leave at once.
+Dialogue: 0,0:03:16.68,0:03:19.80,BottomCenter,,0000,0000,0000,,Take care, Leo, Nanaka.
+Dialogue: 0,0:03:23.80,0:03:25.97,BottomCenter,,0000,0000,0000,,That took you longer than expected.
+Dialogue: 0,0:03:32.84,0:03:38.34,BottomCenter,,0000,0000,0000,,So Leo thought you wanted to\Ngo punch the saint?
+Dialogue: 0,0:03:39.18,0:03:42.30,BottomCenter,,0000,0000,0000,,My brother is the head of\Nthe Crown Investigatory Office.
+Dialogue: 0,0:03:42.39,0:03:44.26,BottomCenter,,0000,0000,0000,,Surely there's no need to hide the fact
+Dialogue: 0,0:03:44.59,0:03:49.09,BottomCenter,,0000,0000,0000,,that I'm accompanying you on the holy\Nland pilgrimage, nor the reason why.
+Dialogue: 0,0:03:49.18,0:03:51.22,BottomCenter,,0000,0000,0000,,No, we definitely need to hide it.
+Dialogue: 0,0:03:51.30,0:03:52.55,BottomCenter,,0000,0000,0000,,May I ask why?
+Dialogue: 0,0:03:52.64,0:03:54.68,BottomCenter,,0000,0000,0000,,Because the longer we keep it a secret,
+Dialogue: 0,0:03:54.76,0:03:57.76,BottomCenter,,0000,0000,0000,,the funnier his reaction will be\Nwhen he finds out.
+Dialogue: 0,0:03:57.84,0:03:59.59,BottomCenter,,0000,0000,0000,,May I pulverize you now?
+Dialogue: 0,0:03:59.93,0:04:03.51,BottomCenter,,0000,0000,0000,,All jokes aside, ever since\Nthe Godwin incident,
+Dialogue: 0,0:04:03.59,0:04:06.97,BottomCenter,,0000,0000,0000,,the neighboring realms\Nhave been acting suspiciously.
+Dialogue: 0,0:04:07.05,0:04:12.09,BottomCenter,,0000,0000,0000,,We've dealt with the corrupt nobles,\Nbut the court itself has not yet stabilized.
+Dialogue: 0,0:04:12.47,0:04:15.01,BottomCenter,,0000,0000,0000,,There's a chance of spies\Nin our midst as well.
+Dialogue: 0,0:04:15.55,0:04:19.97,BottomCenter,,0000,0000,0000,,Thus, these things must remain\Nconfidential, even from Leo.
+Dialogue: 0,0:04:20.43,0:04:21.72,BottomCenter,,0000,0000,0000,,Do you understand?
+Dialogue: 0,0:04:24.18,0:04:26.97,BottomCenter,,0000,0000,0000,,Ah, our destination is in sight.
+Dialogue: 0,0:04:28.14,0:04:30.18,BottomCenter,,0000,0000,0000,,The Wall of Impurity surrounds\Nthe Religious Quarter,
+Dialogue: 0,0:04:30.26,0:04:33.55,BottomCenter,,0000,0000,0000,,from which the holy land\Npilgrimage will depart.
+Dialogue: 0,0:04:33.97,0:04:37.59,BottomCenter,,0000,0000,0000,,I knew it was the headquarters\Nfor both Palmianism and Dianism,
+Dialogue: 0,0:04:37.89,0:04:39.43,BottomCenter,,0000,0000,0000,,but it's still quite grandiose.
+Dialogue: 0,0:04:39.51,0:04:44.18,BottomCenter,,0000,0000,0000,,The Palmian Pope said it was necessary\Nto protect the Religious Quarter
+Dialogue: 0,0:04:44.26,0:04:46.47,BottomCenter,,0000,0000,0000,,from "the filth of the worldly realm."
+Dialogue: 0,0:04:46.76,0:04:50.51,BottomCenter,,0000,0000,0000,,But it's more likely there\Nto obscure his corruption.
+Dialogue: 0,0:04:50.59,0:04:54.14,BottomCenter,,0000,0000,0000,,Palmianism's current head\Nis Pope Sargon, is it not?
+Dialogue: 0,0:04:54.22,0:04:59.68,BottomCenter,,0000,0000,0000,,Yes. Those who've known him since his days\Nas a corrupt merchant call him...
+Dialogue: 0,0:05:00.39,0:05:02.64,BottomCenter,,0000,0000,0000,,The Scheming Social Climber.
+Dialogue: 0,0:05:04.93,0:05:06.43,BottomCenter,,0000,0000,0000,,{\i1}She wants to clobber him.{\i0}
+Dialogue: 0,0:05:08.22,0:05:09.51,BottomCenter,,0000,0000,0000,,What's happened?
+Dialogue: 0,0:05:09.89,0:05:11.05,BottomCenter,,0000,0000,0000,,Well...
+Dialogue: 0,0:05:11.14,0:05:13.97,BottomCenter,,0000,0000,0000,,The gate just closed on us.
+Dialogue: 0,0:05:14.09,0:05:16.68,BottomCenter,,0000,0000,0000,,Excuse me! Why did you close the Holy Gate?
+Dialogue: 0,0:05:16.76,0:05:18.34,BottomCenter,,0000,0000,0000,,Terribly sorry!
+Dialogue: 0,0:05:18.43,0:05:21.76,BottomCenter,,0000,0000,0000,,Pope Sargon issued strict orders\Nthat none may pass
+Dialogue: 0,0:05:21.84,0:05:24.14,BottomCenter,,0000,0000,0000,,without approval of His Majesty himself!
+Dialogue: 0,0:05:24.22,0:05:25.80,BottomCenter,,0000,0000,0000,,That wretched old schemer.
+Dialogue: 0,0:05:25.89,0:05:28.51,BottomCenter,,0000,0000,0000,,He's trying to prevent the pilgrimage.
+Dialogue: 0,0:05:29.84,0:05:33.89,BottomCenter,,0000,0000,0000,,His Majesty's currently attending a conference\Nwith the other realms of the land.
+Dialogue: 0,0:05:33.97,0:05:36.09,BottomCenter,,0000,0000,0000,,Surely His Holiness is aware of this.
+Dialogue: 0,0:05:36.18,0:05:39.68,BottomCenter,,0000,0000,0000,,This sounds like an act of\Nchildish spite to me.
+Dialogue: 0,0:05:40.05,0:05:44.22,BottomCenter,,0000,0000,0000,,I won't tolerate you speaking\Nof our holy father this way!
+Dialogue: 0,0:05:44.30,0:05:46.22,BottomCenter,,0000,0000,0000,,Cease this slander at once!
+Dialogue: 0,0:05:46.76,0:05:53.76,BottomCenter,,0000,0000,0000,,I am Jarmov the Ogre,\NInquisitor of Palmianism!
+Dialogue: 0,0:05:54.76,0:05:57.89,BottomCenter,,0000,0000,0000,,{\i1}Punching that pig would be{\i0}\N{\i1}very satisfying, I'm sure!{\i0}
+Dialogue: 0,0:05:57.97,0:05:59.55,BottomCenter,,0000,0000,0000,,Inquisitor, you say?
+Dialogue: 0,0:05:59.64,0:06:01.26,BottomCenter,,0000,0000,0000,,That's right!
+Dialogue: 0,0:06:01.34,0:06:04.97,BottomCenter,,0000,0000,0000,,It is our duty to expel heretics\Nwho mean harm to Palmianism...
+Dialogue: 0,0:06:05.05,0:06:07.72,BottomCenter,,0000,0000,0000,,even you, Your Highness, if we must!
+Dialogue: 0,0:06:07.80,0:06:14.18,BottomCenter,,0000,0000,0000,,This is done with the approval\Nof our supreme goddess, Palmia!
+Dialogue: 0,0:06:14.26,0:06:18.97,BottomCenter,,0000,0000,0000,,I find it unbelievable that His Majesty\Ncould permit such misconduct.
+Dialogue: 0,0:06:19.26,0:06:22.43,BottomCenter,,0000,0000,0000,,Is it the pope who approved\Nyour organization?
+Dialogue: 0,0:06:23.64,0:06:25.64,BottomCenter,,0000,0000,0000,,Obviously!
+Dialogue: 0,0:06:25.72,0:06:32.64,BottomCenter,,0000,0000,0000,,We inquisitors are His Holiness's\Nmost trusted retainers!
+Dialogue: 0,0:06:32.72,0:06:35.34,BottomCenter,,0000,0000,0000,,In other words, apostles of our great goddess!
+Dialogue: 0,0:06:35.84,0:06:40.30,BottomCenter,,0000,0000,0000,,Behold! With this sacred hammer\Nentrusted to me by Goddess Palmia,
+Dialogue: 0,0:06:40.39,0:06:43.43,BottomCenter,,0000,0000,0000,,I shall deliver punishment unto the heretics!
+Dialogue: 0,0:06:43.51,0:06:45.47,BottomCenter,,0000,0000,0000,,Have I abided by the terms of our agreement?
+Dialogue: 0,0:06:45.55,0:06:47.97,BottomCenter,,0000,0000,0000,,MAGIC ITEM FOR RECORDING SPEECH\N- Well, it's only slightly better than nothing.
+Dialogue: 0,0:06:48.09,0:06:49.26,BottomCenter,,0000,0000,0000,,MAGIC ITEM FOR RECORDING SPEECH\N- I leave the rest to you.
+Dialogue: 0,0:06:49.34,0:06:50.64,BottomCenter,,0000,0000,0000,,Follow your heart.
+Dialogue: 0,0:06:53.30,0:06:56.51,BottomCenter,,0000,0000,0000,,Let us begin by opening the gate.
+Dialogue: 0,0:06:58.97,0:07:01.22,BottomCenter,,0000,0000,0000,,Hah! Fool!
+Dialogue: 0,0:07:01.30,0:07:05.64,BottomCenter,,0000,0000,0000,,There's no battering ram nor spell\Nthat could put a scratch on the Holy Gate!
+Dialogue: 0,0:07:05.72,0:07:07.09,BottomCenter,,0000,0000,0000,,You see—
+Dialogue: 0,0:07:07.89,0:07:09.18,BottomCenter,,0000,0000,0000,,An earthquake?
+Dialogue: 0,0:07:14.72,0:07:16.14,BottomCenter,,0000,0000,0000,,With her bare hands?!
+Dialogue: 0,0:07:16.59,0:07:21.26,BottomCenter,,0000,0000,0000,,Allow me to explain what\Nyou may have overlooked.
+Dialogue: 0,0:07:21.34,0:07:23.93,BottomCenter,,0000,0000,0000,,To open this gate, one must push—
+Dialogue: 0,0:07:24.01,0:07:25.68,BottomCenter,,0000,0000,0000,,not pull.
+Dialogue: 0,0:07:25.76,0:07:27.51,BottomCenter,,0000,0000,0000,,We know that!
+Dialogue: 0,0:07:27.97,0:07:29.43,BottomCenter,,0000,0000,0000,,M-Monster!
+Dialogue: 0,0:07:30.01,0:07:32.59,BottomCenter,,0000,0000,0000,,What a rude thing to say\Nto a lovely young maiden.
+Dialogue: 0,0:07:32.68,0:07:37.30,BottomCenter,,0000,0000,0000,,Wait, is she... Scarlet El Vandimion?!
+Dialogue: 0,0:07:38.14,0:07:39.30,BottomCenter,,0000,0000,0000,,The Bloodstained Lady?!
+Dialogue: 0,0:07:39.39,0:07:40.93,BottomCenter,,0000,0000,0000,,The Lady of Beatings!
+Dialogue: 0,0:07:41.01,0:07:43.59,BottomCenter,,0000,0000,0000,,G-Get away! She'll beat us all to death!
+Dialogue: 0,0:07:45.01,0:07:45.97,BottomCenter,,0000,0000,0000,,You!
+Dialogue: 0,0:07:46.05,0:07:50.51,BottomCenter,,0000,0000,0000,,Embodiment of evil\Nwho entrapped Minister Godwin!
+Dialogue: 0,0:07:51.64,0:07:53.22,BottomCenter,,0000,0000,0000,,I'm afraid I must borrow this.
+Dialogue: 0,0:07:55.68,0:07:57.18,BottomCenter,,0000,0000,0000,,Fool!
+Dialogue: 0,0:07:57.59,0:08:00.72,BottomCenter,,0000,0000,0000,,You can't block this with a flimsy pole—
+Dialogue: 0,0:08:08.93,0:08:10.30,BottomCenter,,0000,0000,0000,,Here you are.
+Dialogue: 0,0:08:13.59,0:08:15.22,BottomCenter,,0000,0000,0000,,No sign of injury?
+Dialogue: 0,0:08:15.97,0:08:18.59,BottomCenter,,0000,0000,0000,,No matter how many times\Nyou may tear my wings asunder,
+Dialogue: 0,0:08:18.68,0:08:21.72,BottomCenter,,0000,0000,0000,,my lofty mission shall never be grounded!
+Dialogue: 0,0:08:22.76,0:08:26.18,BottomCenter,,0000,0000,0000,,As long as I have these healing powers,\NI can rise again!
+Dialogue: 0,0:08:26.59,0:08:28.64,BottomCenter,,0000,0000,0000,,{\i1}This again?{\i0}
+Dialogue: 0,0:08:29.09,0:08:32.51,BottomCenter,,0000,0000,0000,,With righteousness\Non my side, I will never l—
+Dialogue: 0,0:08:38.84,0:08:41.55,BottomCenter,,0000,0000,0000,,"If walloped hard enough,\Neven pigs can fly."
+Dialogue: 0,0:08:41.64,0:08:46.97,BottomCenter,,0000,0000,0000,,It's a saying that means punching can\Nresolve seemingly impossible dilemmas.
+Dialogue: 0,0:08:47.09,0:08:51.93,BottomCenter,,0000,0000,0000,,Perhaps it will become\Na common proverb in the future.
+Dialogue: 0,0:08:52.01,0:08:54.43,BottomCenter,,0000,0000,0000,,I can't imagine anyone using it but you.
+Dialogue: 0,0:08:54.76,0:08:56.34,BottomCenter,,0000,0000,0000,,Make way!
+Dialogue: 0,0:08:57.84,0:08:59.14,BottomCenter,,0000,0000,0000,,Th-That's...
+Dialogue: 0,0:08:59.22,0:09:01.89,BottomCenter,,0000,0000,0000,,The Holy Order of Diana!
+Dialogue: 0,0:09:03.05,0:09:04.30,BottomCenter,,0000,0000,0000,,Sir Paragas.
+Dialogue: 0,0:09:04.59,0:09:06.18,BottomCenter,,0000,0000,0000,,I'm so glad you're safe!
+Dialogue: 0,0:09:07.34,0:09:10.18,BottomCenter,,0000,0000,0000,,I'm terribly sorry we were late to meet you.
+Dialogue: 0,0:09:10.26,0:09:16.47,BottomCenter,,0000,0000,0000,,We were dealing with scattered riots by\Nwhat we believe to be worshipers of Palmia.
+Dialogue: 0,0:09:16.89,0:09:21.05,BottomCenter,,0000,0000,0000,,The unifying power of Dianism\Ncreated by the holy land pilgrimage
+Dialogue: 0,0:09:21.14,0:09:22.84,BottomCenter,,0000,0000,0000,,must displease them greatly.
+Dialogue: 0,0:09:22.93,0:09:27.43,BottomCenter,,0000,0000,0000,,There may be something else\Nthey're really after.
+Dialogue: 0,0:09:27.51,0:09:28.80,BottomCenter,,0000,0000,0000,,What's this?
+Dialogue: 0,0:09:28.89,0:09:31.93,BottomCenter,,0000,0000,0000,,Captain, I see the gang's all here! What's up?
+Dialogue: 0,0:09:32.01,0:09:35.43,BottomCenter,,0000,0000,0000,,You bastard! Where have you been?!
+Dialogue: 0,0:09:35.51,0:09:37.51,BottomCenter,,0000,0000,0000,,Hey, chill out.
+Dialogue: 0,0:09:38.09,0:09:40.26,BottomCenter,,0000,0000,0000,,Whoa, look at that babe!
+Dialogue: 0,0:09:40.34,0:09:41.76,BottomCenter,,0000,0000,0000,,Where have you been all my life?!
+Dialogue: 0,0:09:41.84,0:09:45.14,BottomCenter,,0000,0000,0000,,I thought the order taught their knights\Nbetter manners than that.
+Dialogue: 0,0:09:45.51,0:09:47.64,BottomCenter,,0000,0000,0000,,Hey, you Prince Julius?
+Dialogue: 0,0:09:47.72,0:09:49.55,BottomCenter,,0000,0000,0000,,You fool!
+Dialogue: 0,0:09:49.64,0:09:51.05,BottomCenter,,0000,0000,0000,,The unmitigated insolence!
+Dialogue: 0,0:09:51.14,0:09:55.51,BottomCenter,,0000,0000,0000,,I'll beat some sense into that empty\Nhead of yours once and for all!
+Dialogue: 0,0:09:55.59,0:09:57.09,BottomCenter,,0000,0000,0000,,N-No violence, please!
+Dialogue: 0,0:09:57.89,0:10:00.55,BottomCenter,,0000,0000,0000,,F-Fine, I'll do it right!
+Dialogue: 0,0:10:01.51,0:10:07.76,BottomCenter,,0000,0000,0000,,Head Knight of the Holy Order,\NDios Westwood, at your service.
+Dialogue: 0,0:10:07.84,0:10:09.47,BottomCenter,,0000,0000,0000,,I look forward to working with you.
+Dialogue: 0,0:10:09.93,0:10:12.34,BottomCenter,,0000,0000,0000,,Indeed. As do I.
+Dialogue: 0,0:10:12.43,0:10:16.80,BottomCenter,,0000,0000,0000,,{\i1}Prince Julius seems to struggle{\i0}\N{\i1}with freewheeling types like him.{\i0}
+Dialogue: 0,0:10:16.89,0:10:19.14,BottomCenter,,0000,0000,0000,,It's a true pleasure to meet you.
+Dialogue: 0,0:10:19.22,0:10:22.05,BottomCenter,,0000,0000,0000,,My name is Scarlet El Vandimion.
+Dialogue: 0,0:10:22.76,0:10:24.26,BottomCenter,,0000,0000,0000,,I'm head over heels already!
+Dialogue: 0,0:10:24.34,0:10:26.26,BottomCenter,,0000,0000,0000,,Be my girlfriend, okay?
+Dialogue: 0,0:10:29.68,0:10:33.43,BottomCenter,,0000,0000,0000,,Say, Scarlet.\NDo class differences bother you?
+Dialogue: 0,0:10:33.51,0:10:34.76,BottomCenter,,0000,0000,0000,,Well, let me think.
+Dialogue: 0,0:10:34.84,0:10:38.84,BottomCenter,,0000,0000,0000,,They do not bother me personally,\Nbut I was born to a noble house.
+Dialogue: 0,0:10:38.93,0:10:41.14,BottomCenter,,0000,0000,0000,,It is my duty to marry\Na man of a certain station.
+Dialogue: 0,0:10:41.22,0:10:42.97,BottomCenter,,0000,0000,0000,,Hey, no worries there.
+Dialogue: 0,0:10:43.05,0:10:46.14,BottomCenter,,0000,0000,0000,,I don't look like much,\Nbut I'm the son of elvish royalty!
+Dialogue: 0,0:10:46.22,0:10:49.80,BottomCenter,,0000,0000,0000,,I like to tell people that my mother's\Na human, and I'm a half-elf.
+Dialogue: 0,0:10:49.89,0:10:51.68,BottomCenter,,0000,0000,0000,,Wait, scratch that "tell people" part.
+Dialogue: 0,0:10:52.59,0:10:54.14,BottomCenter,,0000,0000,0000,,You are quite entertaining.
+Dialogue: 0,0:10:54.43,0:10:55.51,BottomCenter,,0000,0000,0000,,{\i1}However...{\i0}
+Dialogue: 0,0:10:55.59,0:10:56.97,BottomCenter,,0000,0000,0000,,{\i1}This is unacceptable.{\i0}
+Dialogue: 0,0:10:57.05,0:11:01.14,BottomCenter,,0000,0000,0000,,{\i1}One must respect the standard social mores.{\i0}
+Dialogue: 0,0:11:04.68,0:11:08.26,BottomCenter,,0000,0000,0000,,I must ask that you show\Nmy companion some respect.
+Dialogue: 0,0:11:08.97,0:11:12.34,BottomCenter,,0000,0000,0000,,Oh, is {\i1}that{\i0} what this is?
+Dialogue: 0,0:11:12.43,0:11:14.72,BottomCenter,,0000,0000,0000,,Yes, that's it exactly.
+Dialogue: 0,0:11:15.72,0:11:19.76,BottomCenter,,0000,0000,0000,,Now that we're clear,\NI ask that you leave Scarlet alone.
+Dialogue: 0,0:11:19.84,0:11:21.80,BottomCenter,,0000,0000,0000,,Well, now we're in a pickle.
+Dialogue: 0,0:11:21.89,0:11:24.22,BottomCenter,,0000,0000,0000,,I hate taking orders, see?
+Dialogue: 0,0:11:24.30,0:11:27.26,BottomCenter,,0000,0000,0000,,And I'd look pretty lame\Nif I backed down after that...
+Dialogue: 0,0:11:27.34,0:11:30.14,BottomCenter,,0000,0000,0000,,Dios!
+Dialogue: 0,0:11:30.22,0:11:31.72,BottomCenter,,0000,0000,0000,,- Show some respect for His Highness!\N- You fool! Act befitting a knight!
+Dialogue: 0,0:11:31.80,0:11:33.14,BottomCenter,,0000,0000,0000,,I'll beat some sense into you!
+Dialogue: 0,0:11:33.22,0:11:36.22,BottomCenter,,0000,0000,0000,,C'mon, guys! I'm just joking around!
+Dialogue: 0,0:11:36.30,0:11:37.89,BottomCenter,,0000,0000,0000,,We don't want to hear it!
+Dialogue: 0,0:11:37.97,0:11:39.68,BottomCenter,,0000,0000,0000,,Bye, Scarlet!
+Dialogue: 0,0:11:39.76,0:11:41.59,BottomCenter,,0000,0000,0000,,Call on me for a date sometime!
+Dialogue: 0,0:11:41.68,0:11:43.30,BottomCenter,,0000,0000,0000,,I beg your forgiveness.
+Dialogue: 0,0:11:43.39,0:11:46.05,BottomCenter,,0000,0000,0000,,He joined the order one year ago.
+Dialogue: 0,0:11:46.14,0:11:48.97,BottomCenter,,0000,0000,0000,,He's an extremely talented fighter,\Nbut so cavalier...
+Dialogue: 0,0:11:49.09,0:11:52.09,BottomCenter,,0000,0000,0000,,{\i1}I could tell he had talent.{\i0}
+Dialogue: 0,0:11:52.43,0:11:56.68,BottomCenter,,0000,0000,0000,,{\i1}He even seemed to notice{\i0}\N{\i1}that I was about to hit him.{\i0}
+Dialogue: 0,0:11:57.89,0:11:59.59,BottomCenter,,0000,0000,0000,,If I may, Prince Julius.
+Dialogue: 0,0:12:00.93,0:12:01.97,BottomCenter,,0000,0000,0000,,Yes?
+Dialogue: 0,0:12:02.05,0:12:05.39,BottomCenter,,0000,0000,0000,,When do you intend to release my hand?
+Dialogue: 0,0:12:11.43,0:12:15.39,BottomCenter,,0000,0000,0000,,Forgive me. I acted without thinking.
+Dialogue: 0,0:12:15.72,0:12:20.84,BottomCenter,,0000,0000,0000,,And what did Sir Dios mean before\Nabout "what this is"?
+Dialogue: 0,0:12:20.93,0:12:23.55,BottomCenter,,0000,0000,0000,,Well, we'd better get over to Saint Diana!
+Dialogue: 0,0:12:27.93,0:12:30.97,BottomCenter,,0000,0000,0000,,Saint Diana. I am pleased to see you well.
+Dialogue: 0,0:12:31.59,0:12:33.34,BottomCenter,,0000,0000,0000,,I realize we've just arrived,
+Dialogue: 0,0:12:33.43,0:12:36.72,BottomCenter,,0000,0000,0000,,but I feel we should discuss\Nthe pilgrimage ceremony immediately.
+Dialogue: 0,0:12:37.09,0:12:40.34,BottomCenter,,0000,0000,0000,,To preserve the confidential\Nnature of our discussion,
+Dialogue: 0,0:12:40.43,0:12:42.68,BottomCenter,,0000,0000,0000,,I would request a room\Nfor the select few of us.
+Dialogue: 0,0:12:45.14,0:12:49.30,BottomCenter,,0000,0000,0000,,That said, perhaps it would be\Nbetter with a chaperone.
+Dialogue: 0,0:12:49.39,0:12:50.84,BottomCenter,,0000,0000,0000,,You think something's lacking?
+Dialogue: 0,0:12:50.93,0:12:53.97,BottomCenter,,0000,0000,0000,,No, I wouldn't say that exactly...
+Dialogue: 0,0:12:58.05,0:13:00.30,BottomCenter,,0000,0000,0000,,Big Sister Scarlet!
+Dialogue: 0,0:13:00.97,0:13:03.22,BottomCenter,,0000,0000,0000,,It has been some time, Saint Diana.
+Dialogue: 0,0:13:03.30,0:13:05.93,BottomCenter,,0000,0000,0000,,It's you... Big Sister...
+Dialogue: 0,0:13:06.01,0:13:08.51,BottomCenter,,0000,0000,0000,,It's really you, Big Sister Scarlet!
+Dialogue: 0,0:13:09.01,0:13:09.97,BottomCenter,,0000,0000,0000,,Excuse me.
+Dialogue: 0,0:13:10.05,0:13:12.59,BottomCenter,,0000,0000,0000,,Shouldn't you greet {\i1}me{\i0} first?
+Dialogue: 0,0:13:15.05,0:13:17.55,BottomCenter,,0000,0000,0000,,Unhand me, you {\i1}man{\i0}!
+Dialogue: 0,0:13:18.97,0:13:21.47,BottomCenter,,0000,0000,0000,,Do we require a chaperone?
+Dialogue: 0,0:13:22.22,0:13:23.76,BottomCenter,,0000,0000,0000,,N-Never!
+Dialogue: 0,0:13:23.84,0:13:26.97,BottomCenter,,0000,0000,0000,,That would waste precious time\NI could be using to love on Scarlet!
+Dialogue: 0,0:13:27.09,0:13:28.05,BottomCenter,,0000,0000,0000,,Idiot!
+Dialogue: 0,0:13:28.14,0:13:29.39,BottomCenter,,0000,0000,0000,,Is that your priority?
+Dialogue: 0,0:13:29.47,0:13:30.97,BottomCenter,,0000,0000,0000,,Not much of a saint, are you?
+Dialogue: 0,0:13:31.05,0:13:32.30,BottomCenter,,0000,0000,0000,,Oh, please!
+Dialogue: 0,0:13:33.59,0:13:35.09,BottomCenter,,0000,0000,0000,,Big Sister!
+Dialogue: 0,0:13:35.18,0:13:38.55,BottomCenter,,0000,0000,0000,,Tell that black-hearted prince\Nto stop teasing me!
+Dialogue: 0,0:13:38.64,0:13:42.05,BottomCenter,,0000,0000,0000,,I am relieved to see you\Nin such good spirits, Saint Diana.
+Dialogue: 0,0:13:42.76,0:13:46.34,BottomCenter,,0000,0000,0000,,Now... let us begin the discussion.
+Dialogue: 0,0:13:47.34,0:13:48.97,BottomCenter,,0000,0000,0000,,{\i1}The holy land pilgrimage.{\i0}
+Dialogue: 0,0:13:49.43,0:13:53.93,BottomCenter,,0000,0000,0000,,{\i1}It is a tradition that first began{\i0}\N{\i1}three hundred years ago.{\i0}
+Dialogue: 0,0:13:54.59,0:13:58.93,BottomCenter,,0000,0000,0000,,{\i1}The Kingdom of Pallistan was under threat{\i0}\N{\i1}by monsters unleashed by the Demon King,{\i0}
+Dialogue: 0,0:13:59.01,0:14:00.97,BottomCenter,,0000,0000,0000,,{\i1}who ruled over the Demon Continent.{\i0}
+Dialogue: 0,0:14:01.09,0:14:04.47,BottomCenter,,0000,0000,0000,,{\i1}Little by little,{\i0}\N{\i1}they encroached upon our lands.{\i0}
+Dialogue: 0,0:14:05.26,0:14:07.97,BottomCenter,,0000,0000,0000,,{\i1}Until one day, in a village near the border,{\i0}
+Dialogue: 0,0:14:08.09,0:14:10.76,BottomCenter,,0000,0000,0000,,{\i1}a girl appeared with the power of Exorcism.{\i0}
+Dialogue: 0,0:14:17.22,0:14:20.97,BottomCenter,,0000,0000,0000,,{\i1}The girl installed Holy Gems{\i0}\N{\i1}of Purification in villages{\i0}
+Dialogue: 0,0:14:21.09,0:14:23.18,BottomCenter,,0000,0000,0000,,{\i1}on the border in the four cardinal directions{\i0}
+Dialogue: 0,0:14:23.26,0:14:24.89,BottomCenter,,0000,0000,0000,,{\i1}and established a barrier.{\i0}
+Dialogue: 0,0:14:25.26,0:14:31.22,BottomCenter,,0000,0000,0000,,{\i1}The barrier ended the threat{\i0}\N{\i1}of monster invasion into Pallistan.{\i0}
+Dialogue: 0,0:14:31.68,0:14:35.68,BottomCenter,,0000,0000,0000,,{\i1}Unfortunately, the Holy Gems and their barrier{\i0}
+Dialogue: 0,0:14:35.76,0:14:40.55,BottomCenter,,0000,0000,0000,,{\i1}gradually lost effectiveness{\i0}\N{\i1}after the girl died.{\i0}
+Dialogue: 0,0:14:40.64,0:14:45.97,BottomCenter,,0000,0000,0000,,{\i1}As the people began to lose hope,{\i0}\N{\i1}a new savior appeared.{\i0}
+Dialogue: 0,0:14:46.59,0:14:49.26,BottomCenter,,0000,0000,0000,,{\i1}Her name was Diana.{\i0}
+Dialogue: 0,0:14:49.89,0:14:53.51,BottomCenter,,0000,0000,0000,,{\i1}She had the same name as the girl{\i0}\N{\i1}who set up the first barrier.{\i0}
+Dialogue: 0,0:14:53.59,0:14:55.43,BottomCenter,,0000,0000,0000,,{\i1}She purified the Holy Gems,{\i0}
+Dialogue: 0,0:14:55.51,0:14:57.80,BottomCenter,,0000,0000,0000,,{\i1}restored the barrier,{\i0}
+Dialogue: 0,0:14:57.89,0:15:00.43,BottomCenter,,0000,0000,0000,,{\i1}and saved the kingdom from the monster threat.{\i0}
+Dialogue: 0,0:15:01.43,0:15:05.93,BottomCenter,,0000,0000,0000,,{\i1}The king built a cathedral to honor{\i0}\N{\i1}the two girls with divine power{\i0}
+Dialogue: 0,0:15:06.01,0:15:08.39,BottomCenter,,0000,0000,0000,,{\i1}and made them an object of faith.{\i0}
+Dialogue: 0,0:15:08.97,0:15:11.89,BottomCenter,,0000,0000,0000,,{\i1}Since then, any time the barrier{\i0}\N{\i1}has seemed on the brink of failing,{\i0}
+Dialogue: 0,0:15:11.97,0:15:14.59,BottomCenter,,0000,0000,0000,,{\i1}a girl with the power{\i0}\N{\i1}of Exorcism has appeared,{\i0}
+Dialogue: 0,0:15:14.68,0:15:20.18,BottomCenter,,0000,0000,0000,,{\i1}to serve as the new symbol{\i0}\N{\i1}of faith: Saint Diana.{\i0}
+Dialogue: 0,0:15:21.89,0:15:24.84,BottomCenter,,0000,0000,0000,,Unfortunately, this is the latest one.
+Dialogue: 0,0:15:24.93,0:15:28.09,BottomCenter,,0000,0000,0000,,I believe the saints of history\Nare rolling in their graves.
+Dialogue: 0,0:15:28.18,0:15:33.14,BottomCenter,,0000,0000,0000,,Are you mocking me because I was\Na simple villager until I was seven?!
+Dialogue: 0,0:15:33.43,0:15:36.80,BottomCenter,,0000,0000,0000,,Big Sister! Hold me tighter!
+Dialogue: 0,0:15:36.89,0:15:38.51,BottomCenter,,0000,0000,0000,,As you wish.
+Dialogue: 0,0:15:38.59,0:15:40.72,BottomCenter,,0000,0000,0000,,The purpose of the holy land pilgrimage
+Dialogue: 0,0:15:40.80,0:15:43.80,BottomCenter,,0000,0000,0000,,is the purification of the Holy Gems\Nand the revitalization of the barrier.
+Dialogue: 0,0:15:43.89,0:15:45.80,BottomCenter,,0000,0000,0000,,It's an important ceremony.
+Dialogue: 0,0:15:45.89,0:15:47.84,BottomCenter,,0000,0000,0000,,You should take it a bit more seriously.
+Dialogue: 0,0:15:47.93,0:15:50.43,BottomCenter,,0000,0000,0000,,We'll conduct the rites in a few days\Nand head out.
+Dialogue: 0,0:15:50.51,0:15:54.55,BottomCenter,,0000,0000,0000,,Aw, that parade is exhausting!\NI have to stand the whole time!
+Dialogue: 0,0:15:54.64,0:15:55.97,BottomCenter,,0000,0000,0000,,Too bad.
+Dialogue: 0,0:15:56.05,0:16:00.55,BottomCenter,,0000,0000,0000,,It is important for the subjects to see\Nthat Saint Diana is alive and well.
+Dialogue: 0,0:16:00.64,0:16:03.18,BottomCenter,,0000,0000,0000,,It will keep the Palmians in check as well.
+Dialogue: 0,0:16:03.26,0:16:05.97,BottomCenter,,0000,0000,0000,,You must maintain a sense\Nof dignity befitting a saint.
+Dialogue: 0,0:16:06.97,0:16:11.64,BottomCenter,,0000,0000,0000,,You've lost your saint's powers as it is.
+Dialogue: 0,0:16:11.72,0:16:13.51,BottomCenter,,0000,0000,0000,,At least fulfill your role as figurehead—
+Dialogue: 0,0:16:13.59,0:16:14.84,BottomCenter,,0000,0000,0000,,Prince Julius.
+Dialogue: 0,0:16:17.51,0:16:20.55,BottomCenter,,0000,0000,0000,,It's all right, Big Sister.\NIt's true, after all.
+Dialogue: 0,0:16:20.64,0:16:25.47,BottomCenter,,0000,0000,0000,,I don't like it, but this really\Nis the least I can do right now.
+Dialogue: 0,0:16:26.47,0:16:29.14,BottomCenter,,0000,0000,0000,,I just wanted to whine a little.\NIt's all a joke!
+Dialogue: 0,0:16:29.47,0:16:31.51,BottomCenter,,0000,0000,0000,,I think that's enough discussion for today.
+Dialogue: 0,0:16:31.59,0:16:33.51,BottomCenter,,0000,0000,0000,,Big Sister, you're sleeping over, aren't you?
+Dialogue: 0,0:16:33.59,0:16:35.97,BottomCenter,,0000,0000,0000,,Yes, if I may.
+Dialogue: 0,0:16:36.05,0:16:38.39,BottomCenter,,0000,0000,0000,,Then we'll talk later!
+Dialogue: 0,0:16:39.59,0:16:41.14,BottomCenter,,0000,0000,0000,,See ya then!
+Dialogue: 0,0:16:43.93,0:16:46.64,BottomCenter,,0000,0000,0000,,Such a transparent bluff.
+Dialogue: 0,0:16:46.72,0:16:51.72,BottomCenter,,0000,0000,0000,,If you realize that she's bluffing,\Nyou should be kinder to her.
+Dialogue: 0,0:16:51.80,0:16:53.59,BottomCenter,,0000,0000,0000,,I failed to check my thoughts.
+Dialogue: 0,0:16:53.68,0:16:55.18,BottomCenter,,0000,0000,0000,,I'll be more careful next time.
+Dialogue: 0,0:16:55.89,0:16:58.72,BottomCenter,,0000,0000,0000,,{\i1}Prince Julius does so many things well,{\i0}
+Dialogue: 0,0:16:58.80,0:17:02.39,BottomCenter,,0000,0000,0000,,{\i1}but he can't sense the inner{\i0}\N{\i1}workings of a woman's heart.{\i0}
+Dialogue: 0,0:17:02.89,0:17:08.22,BottomCenter,,0000,0000,0000,,{\i1}No, perhaps it's a reflection{\i0}\N{\i1}of the pilgrimage's importance.{\i0}
+Dialogue: 0,0:17:09.68,0:17:14.14,BottomCenter,,0000,0000,0000,,And then I told him,\N"You are an absolute pig."
+Dialogue: 0,0:17:14.22,0:17:19.55,BottomCenter,,0000,0000,0000,,And as he stood there agape, I punched\Nthat wicked noble right in his stupid face.
+Dialogue: 0,0:17:19.64,0:17:21.76,BottomCenter,,0000,0000,0000,,You're amazing, Big Sister!
+Dialogue: 0,0:17:22.09,0:17:25.14,BottomCenter,,0000,0000,0000,,I hope I can become a lady like you!
+Dialogue: 0,0:17:25.22,0:17:28.14,BottomCenter,,0000,0000,0000,,So beautiful and strong\Nand independent of any man...
+Dialogue: 0,0:17:28.22,0:17:31.34,BottomCenter,,0000,0000,0000,,You don't favor\Nthe young gentlemen, Saint Diana?
+Dialogue: 0,0:17:31.43,0:17:32.84,BottomCenter,,0000,0000,0000,,Hell no!
+Dialogue: 0,0:17:32.93,0:17:38.34,BottomCenter,,0000,0000,0000,,They're always filthy with coarse hair and\Nbulging muscles and they boss you around...
+Dialogue: 0,0:17:38.43,0:17:41.05,BottomCenter,,0000,0000,0000,,What of Prince Julius, then?
+Dialogue: 0,0:17:41.14,0:17:42.51,BottomCenter,,0000,0000,0000,,The prince?
+Dialogue: 0,0:17:42.59,0:17:46.97,BottomCenter,,0000,0000,0000,,I guess he's good-looking,\Nand he has a nice build...
+Dialogue: 0,0:17:47.09,0:17:49.26,BottomCenter,,0000,0000,0000,,But screw that! He's a huge jerk!
+Dialogue: 0,0:17:49.34,0:17:51.43,BottomCenter,,0000,0000,0000,,He's always making fun of my height!
+Dialogue: 0,0:17:51.51,0:17:53.26,BottomCenter,,0000,0000,0000,,I do sympathize.
+Dialogue: 0,0:17:53.34,0:17:57.05,BottomCenter,,0000,0000,0000,,He frequently makes me\Nthe object of teasing as well.
+Dialogue: 0,0:17:57.14,0:17:59.51,BottomCenter,,0000,0000,0000,,He treats you that way too, Big Sister?!
+Dialogue: 0,0:17:59.59,0:18:00.80,BottomCenter,,0000,0000,0000,,That black-hearted prince!
+Dialogue: 0,0:18:00.89,0:18:03.30,BottomCenter,,0000,0000,0000,,Next time I see him, I'll give it to him!
+Dialogue: 0,0:18:04.68,0:18:09.97,BottomCenter,,0000,0000,0000,,Isn't there a silver-haired, blue-eyed\NPrince Charming on a white steed
+Dialogue: 0,0:18:10.05,0:18:12.43,BottomCenter,,0000,0000,0000,,out there to sweep me away?
+Dialogue: 0,0:18:12.51,0:18:14.18,BottomCenter,,0000,0000,0000,,I fear I don't know.
+Dialogue: 0,0:18:14.26,0:18:17.09,BottomCenter,,0000,0000,0000,,Silver hair and blue eyes\Nis a rare combination.
+Dialogue: 0,0:18:17.18,0:18:19.64,BottomCenter,,0000,0000,0000,,It seems rather unlikely.
+Dialogue: 0,0:18:21.22,0:18:22.93,BottomCenter,,0000,0000,0000,,What is the matter?
+Dialogue: 0,0:18:23.01,0:18:24.18,BottomCenter,,0000,0000,0000,,Nothing!
+Dialogue: 0,0:18:24.26,0:18:26.26,BottomCenter,,0000,0000,0000,,I was just enchanted by your beauty.
+Dialogue: 0,0:18:26.84,0:18:27.89,BottomCenter,,0000,0000,0000,,Saint Diana.
+Dialogue: 0,0:18:27.97,0:18:30.72,BottomCenter,,0000,0000,0000,,Your bedtime has arrived.
+Dialogue: 0,0:18:31.76,0:18:34.18,BottomCenter,,0000,0000,0000,,I should be going.
+Dialogue: 0,0:18:34.55,0:18:35.55,BottomCenter,,0000,0000,0000,,No!
+Dialogue: 0,0:18:35.64,0:18:38.39,BottomCenter,,0000,0000,0000,,I want to speak with you longer!
+Dialogue: 0,0:18:39.34,0:18:42.72,BottomCenter,,0000,0000,0000,,I know! Stay with me in bed tonight.
+Dialogue: 0,0:18:42.80,0:18:44.97,BottomCenter,,0000,0000,0000,,I'm Saint Diana, after all.
+Dialogue: 0,0:18:45.05,0:18:47.14,BottomCenter,,0000,0000,0000,,I'm allowed to share a bed—
+Dialogue: 0,0:18:48.01,0:18:49.84,BottomCenter,,0000,0000,0000,,None of that, now.
+Dialogue: 0,0:18:51.76,0:18:55.64,BottomCenter,,0000,0000,0000,,Big Sister... may I ask you one favor?
+Dialogue: 0,0:18:55.72,0:18:57.59,BottomCenter,,0000,0000,0000,,Of course.
+Dialogue: 0,0:18:57.68,0:19:02.55,BottomCenter,,0000,0000,0000,,I was named Diana after the saint...
+Dialogue: 0,0:19:02.64,0:19:06.80,BottomCenter,,0000,0000,0000,,But a lot of other girls were named Diana too,
+Dialogue: 0,0:19:06.89,0:19:09.51,BottomCenter,,0000,0000,0000,,so I wished I'd been named something else.
+Dialogue: 0,0:19:09.84,0:19:16.22,BottomCenter,,0000,0000,0000,,When my father learned that,\Nhe gave me the name "Sanya" in private.
+Dialogue: 0,0:19:16.30,0:19:17.39,BottomCenter,,0000,0000,0000,,So—
+Dialogue: 0,0:19:18.51,0:19:19.76,BottomCenter,,0000,0000,0000,,Saint Diana!
+Dialogue: 0,0:19:22.84,0:19:26.26,BottomCenter,,0000,0000,0000,,I've enjoyed our time together,\Nbut I'll see you tomorrow.
+Dialogue: 0,0:19:27.72,0:19:30.68,BottomCenter,,0000,0000,0000,,Good night to you, Saint Sanya.
+Dialogue: 0,0:19:32.59,0:19:35.76,BottomCenter,,0000,0000,0000,,Okay! Good night, Big Sister!
+Dialogue: 0,0:19:40.39,0:19:41.51,BottomCenter,,0000,0000,0000,,{\i1}What will I do?{\i0}
+Dialogue: 0,0:19:42.43,0:19:43.80,BottomCenter,,0000,0000,0000,,Big Sister...
+Dialogue: 0,0:19:44.64,0:19:47.97,BottomCenter,,0000,0000,0000,,I can't use my saint powers anymore.
+Dialogue: 0,0:19:49.55,0:19:53.76,BottomCenter,,0000,0000,0000,,I'm completely worthless\Nif I'm not the saint...
+Dialogue: 0,0:19:57.89,0:20:01.18,BottomCenter,,0000,0000,0000,,The gods play cruel tricks\Nsometimes, don't they?
+Dialogue: 0,0:20:01.97,0:20:06.59,BottomCenter,,0000,0000,0000,,{\i1}I hope the departure ceremony goes smoothly.{\i0}
+Dialogue: 0,0:20:16.30,0:20:17.68,BottomCenter,,0000,0000,0000,,Hey, look!
+Dialogue: 0,0:20:17.76,0:20:19.68,BottomCenter,,0000,0000,0000,,It's the saint's palanquin!
+Dialogue: 0,0:20:20.76,0:20:22.22,BottomCenter,,0000,0000,0000,,Saint Diana!
+Dialogue: 0,0:20:22.30,0:20:24.64,BottomCenter,,0000,0000,0000,,She's simply divine!
+Dialogue: 0,0:20:30.76,0:20:34.18,BottomCenter,,0000,0000,0000,,Saint Diana! Bless me\Nwith the Purifying Chalice too!
+Dialogue: 0,0:20:34.93,0:20:36.14,BottomCenter,,0000,0000,0000,,Long live Saint Diana!
+Dialogue: 0,0:20:36.22,0:20:38.51,BottomCenter,,0000,0000,0000,,You're the guardian angel of Pallistan!
+Dialogue: 0,0:20:38.59,0:20:41.47,BottomCenter,,0000,0000,0000,,I'd say the ceremony is a success.
+Dialogue: 0,0:20:41.55,0:20:42.51,BottomCenter,,0000,0000,0000,,Yes.
+Dialogue: 0,0:20:42.59,0:20:46.55,BottomCenter,,0000,0000,0000,,The enthusiasm of the people\Nhas helped her to relax as well.
+Dialogue: 0,0:20:51.55,0:20:53.68,BottomCenter,,0000,0000,0000,,What was that? Cannon fire?
+Dialogue: 0,0:20:53.76,0:20:55.76,BottomCenter,,0000,0000,0000,,An invasion?!
+Dialogue: 0,0:20:56.30,0:20:57.97,BottomCenter,,0000,0000,0000,,What's going on?
+Dialogue: 0,0:20:58.05,0:20:59.64,BottomCenter,,0000,0000,0000,,Hey, Scarlet!
+Dialogue: 0,0:21:03.97,0:21:05.89,BottomCenter,,0000,0000,0000,,Please, remain calm!
+Dialogue: 0,0:21:05.97,0:21:07.93,BottomCenter,,0000,0000,0000,,Remain calm, everyone!
+Dialogue: 0,0:21:08.47,0:21:10.97,BottomCenter,,0000,0000,0000,,Nothing's been damaged! Calm down!
+Dialogue: 0,0:21:13.18,0:21:14.51,BottomCenter,,0000,0000,0000,,{\i1}It's coming from...{\i0}
+Dialogue: 0,0:21:17.05,0:21:18.80,BottomCenter,,0000,0000,0000,,{\i1}the Palmian cathedral.{\i0}
+Dialogue: 0,0:21:38.30,0:21:41.01,BottomCenter,,0000,0000,0000,,My, what a fine polearm.
+Dialogue: 0,0:21:42.09,0:21:44.26,BottomCenter,,0000,0000,0000,,May I borrow it?
+Dialogue: 0,0:21:45.80,0:21:48.01,BottomCenter,,0000,0000,0000,,Goddess Palmia...
+Dialogue: 0,0:21:51.51,0:21:56.05,BottomCenter,,0000,0000,0000,,Now, it's time I held my own festival...
+Dialogue: 0,0:21:56.51,0:21:59.18,BottomCenter,,0000,0000,0000,,A festival of blood!
+Dialogue: 0,0:23:35.97,0:23:39.84,TopCenter,,0000,0000,0000,,MAY I CARRY OUT A PLAN THAT SHOWS\NA NEW SIDE OF YOU?
+
+ 

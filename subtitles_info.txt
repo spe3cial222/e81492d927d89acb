@@ -1,0 +1,18 @@
+# Subtitles for [Toonworld4all] May I Ask for One Final Thing S01E06 1080p HEVC 10bit WEB-DL Multi Audio ESub v2
+
+Language: eng
+Title: English Dubtitle
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/9d29a6e9cd3b0c40_eng_0.ass
+Filename: 9d29a6e9cd3b0c40_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: eng
+Title: English
+Format: ass (ass)
+URL: https://pub-02a3a857ed68473582dbf7ab469a3932.r2.dev/subtitles/b9da32fac86b2259_eng_1.ass
+Filename: b9da32fac86b2259_eng_1.ass
+
+--------------------------------------------------------------------------------
+
